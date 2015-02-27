@@ -8,6 +8,6 @@ A primary part of the CED Online Toolkit is its "wiki." In other words, the Tool
 * Make requests and ask questions to other Toolkit users.
 
 ***
-Text
+_**Click on the pages in the Menu to the right to explore the Toolkit contents**_
 
 
