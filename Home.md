@@ -1,4 +1,4 @@
-A primary part of the CED Online Toolkit is its "wiki." In other words, the toolkit allows collaborative editing of content, the ability to add new content, and the option of commenting on content. The simplistic structure of a wiki also makes changes to the website structure and content easy, so that it can accommodate the needs of those who use it.
+A primary part of the CED Online Toolkit is its "wiki." In other words, the Toolkit allows collaborative editing of content, the ability to add new content, and the option of commenting on content. The simplistic structure of a wiki also makes changes to the website structure and content easy, allowing the Toolkit to suit the needs of those who use it as it grows.
 
 **In sum, you can use the CED Online Toolkit to:**
 
